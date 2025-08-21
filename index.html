@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hammerspace CSI Helm Chart Repository</title>
+</head>
+<body>
+  <h1>Hammerspace CSI Helm Chart Repository</h1>
+  <p>This repository hosts Helm charts for Hammerspace CSI.</p>
+  
+  <h2>Charts</h2>
+  <ul>
+    <li><a href="index.yaml">index.yaml</a></li>
+    <li><a href="hammerspace-csi-1.2.7.tgz">hammerspace-csi-1.2.7.tgz</a></li>
+    <li><a href="hammerspace-csi-1.2.8.tgz">hammerspace-csi-1.2.8.tgz</a></li>
+  </ul>
+
+  <p>To install via Helm:</p>
+  <pre>
+helm repo add hammerspace https://ravi100k.github.io/csi-plugin-helm-chart
+helm repo update
+helm install hammerspace-csi hammerspace/hammerspace-csi --version 1.2.8
+  </pre>
+</body>
+</html>
