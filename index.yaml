@@ -1,0 +1,24 @@
+apiVersion: v1
+entries:
+  hammerspace-csi:
+  - apiVersion: v2
+    appVersion: v1.2.8
+    created: "2025-08-21T05:43:41.521566179Z"
+    description: A Helm chart for the Hammerspace CSI driver
+    digest: 72a409136455142bbd25bb12e47282c4251077de7465849bb09274a47beee921
+    icon: https://www.hammerspace.com/favicon.ico
+    name: hammerspace-csi
+    urls:
+    - v1.2.8/hammerspace-csi-1.2.8.tgz
+    version: 1.2.8
+  - apiVersion: v2
+    appVersion: v1.2.7
+    created: "2025-08-21T05:43:41.520832023Z"
+    description: A Helm chart for the Hammerspace CSI driver
+    digest: 342c39ef85e06e4ed13fdb2d392bcafbb73e64525e0036f15644d0af35f6412f
+    icon: https://www.hammerspace.com/favicon.ico
+    name: hammerspace-csi
+    urls:
+    - v1.2.7/hammerspace-csi-1.2.7.tgz
+    version: 1.2.7
+generated: "2025-08-21T05:43:41.519768449Z"
